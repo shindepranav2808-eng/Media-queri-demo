@@ -1,0 +1,155 @@
+.container{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    display: flex;
+}
+.box-2{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.box-2 ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 70px;
+    cursor: pointer;
+
+}
+.box-2 a{
+    text-decoration: none;
+}
+.box-2 li:hover{
+    transform: translateY(-10px)
+}
+.box-3{
+    display: flex;
+    align-items: end;
+    background-color: aqua;
+    height: 50px;
+    width: 200px;
+    border-radius: 10%;
+    justify-content: center;
+}
+.box-3 h3{
+    color: brown;
+}
+.hero{
+    display: flex;
+    padding: 40px;
+    gap: 10px;
+    justify-content: space-between;
+}
+.box-4{
+    display: gird;
+    justify-content: left;
+    align-items: left;
+    
+}
+#pra{
+    width: 300px;
+    height: auto;
+}
+.box-4 p{
+    width: 350px;
+    height: auto;
+}
+.box-4 h1{
+    gap: -10px;
+}
+.box-4 h2{
+    display: inline-block;
+    background-color: aqua;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.box-5 img{ 
+    display: grid;
+    justify-content: right;
+    align-items: end;
+    border-radius: 8px;
+}
+.box-5:hover{
+    zoom: 120%;
+    cursor: pointer;
+}
+.box-4:hover{
+    zoom: 130%;
+    cursor: pointer;
+}
+@media (max-width: 375px){
+
+    .container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+    }
+
+    .box-2{
+        display: none;
+    }
+
+    .box-1 h1{
+        font-size: 28px;
+    }
+
+    .box-3{
+        width: auto;
+        height: auto;
+        padding: 8px 12px;
+        border-radius: 6px;
+    }
+
+    .box-3 h3{
+        font-size: 16px;
+        margin: 0;
+    }
+
+    .hero{
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .box-4{
+        width: 100%;
+        text-align: center;
+    }
+
+    #pra{
+        width: 100%;
+        font-size: 28px;
+    }
+
+    .box-4 h1{
+        font-size: 30px;
+    }
+
+    .box-4 p{
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .box-4 h2{
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+
+    .box-5{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .box-5 img{
+        width: 250px;
+        height: auto;
+    }
+}
